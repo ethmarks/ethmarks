@@ -24,6 +24,7 @@
 **Things I use to code**
 
 - a lot of TypeScript
+- a bit of Haskell
 - a bit of Go
 - Zed
 - Framework 13
